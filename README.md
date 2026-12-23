@@ -2,7 +2,7 @@
 Projeto Final de Fundamentos de Programação do Grupo LTDE04
 # Acompanhamento de Aprendizagem Digital
 
-Aplicação de consola desenvolvida em Python segundo o paradigma de Programação Orientada a Objetos (POO) para acompanhar o desempenho de alunos numa plataforma digital de aprendizagem, calcular indicadores individuais, comparar alunos e gerir metas de aprendizagem.
+Aplicação de consola desenvolvida em Python para acompanhar o desempenho de alunos numa plataforma digital de aprendizagem, calcular indicadores individuais, comparar alunos e gerir metas de aprendizagem.
 
 ## Autores
 
