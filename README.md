@@ -15,7 +15,7 @@ Aplicação de consola desenvolvida em Python para acompanhar o desempenho de al
 ## Funcionalidades
 
 1. **Carregar datasets** — Lê e valida os ficheiros `alunos.csv`, `atividades.csv` e `resultados.csv`, reportando registos carregados e rejeitados, com carregamento atómico (mantém os dados anteriores caso falte algum ficheiro).
-2. **Listar alunos ** — Lista todos os alunos ou filtra por turma, sempre ordenados alfabeticamente pelo nome.
+2. **Listar alunos** — Lista todos os alunos ou filtra por turma, sempre ordenados alfabeticamente pelo nome.
 3. **Consultar indicadores de um aluno** — Mostra o estado de todas as atividades do aluno e os seus três indicadores principais.
 4. **Comparar dois alunos** — Apresenta uma tabela comparativa lado a lado dos indicadores de dois alunos distintos.
 5. **Criar meta de aprendizagem** — Permite definir metas com código único, nome, indicador, relação (`>`, `<`, `==`, `>=`, `<=`) e valor objetivo validado.
