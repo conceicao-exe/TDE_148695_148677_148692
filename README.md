@@ -41,7 +41,7 @@ Aplicação de consola desenvolvida em Python para acompanhar o desempenho de al
 └── src/
     ├── aluno.py          # Classe Aluno
     ├── atividade.py      # Classe Atividade
-    ├── gestor.py         # Classe Gestor (lógica de negócio e cálculos)
+    ├── gestor.py         # Classe Gestor (lógica e cálculos)
     ├── gestorDados.py    # Classe GestorDados (leitura e validação dos CSV)
     ├── main.py           # Classe Main (menu principal e ponto de entrada)
     ├── meta.py           # Classe Meta (regras e avaliação de metas)
